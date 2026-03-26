@@ -7,7 +7,7 @@ import Cart from './pages/Cart.js'
 import Checkout from './pages/Checkout.js'
 import Products from './pages/Products.js'
 import ProductDetails from './pages/ProductDetails.js'
-
+import Chatbot from './components/Chatbot.js'
 
 function App() {
   return (
@@ -25,6 +25,7 @@ function App() {
           <Route path="/checkout" element={<Checkout />} />
 
         </Routes>
+        <Chatbot />
       </BrowserRouter>
 
     </div>
